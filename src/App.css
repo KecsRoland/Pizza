@@ -77,3 +77,40 @@ li button:hover {
 .read-the-docs {
   color: #888;
 }
+
+.pizza-details {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.pizza-details h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.pizza-details p {
+  color: #666;
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.pizza-details a {
+  display: inline-block;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin-top: 20px;
+  transition: background-color 0.3s;
+}
+
+.pizza-details a:hover {
+  background-color: #0056b3;
+}
+
+.text-center {
+  text-align: center;
+}
